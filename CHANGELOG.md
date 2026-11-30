@@ -1,3 +1,10 @@
+## [1.2.1](https://github.com/Shevsky/md-to-react-component/compare/v1.2.0...v1.2.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* поправил зависимости rspack ([4cc6229](https://github.com/Shevsky/md-to-react-component/commit/4cc6229dcbbe27aeffe1bf43b82f00e355301053))
+
 # [1.2.0](https://github.com/Shevsky/md-to-react-component/compare/v1.1.3...v1.2.0) (2026-11-11)
 
 
