@@ -17,12 +17,12 @@
   "author": "Konstantin Shevsky",
   "license": "MIT",
   "dependencies": {
-    "@rspack/core": "^2.2.9",
     "cosmiconfig": "^7.0.1",
     "marked": "^17.0.0",
     "webpack-virtual-modules": "^0.6.2"
   },
   "devDependencies": {
+    "@rspack/core": "2.2.9",
     "@semantic-release/changelog": "6.0.3",
     "@semantic-release/commit-analyzer": "13.0.1",
     "@semantic-release/git": "10.0.1",
@@ -37,6 +37,7 @@
     "typescript-json-schema": "0.53.0"
   },
   "peerDependencies": {
+    "@rspack/core": "^2.2.9",
     "react": ">16.0.0",
     "webpack": ">5.0.0"
   },

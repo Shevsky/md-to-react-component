@@ -1,5 +1,5 @@
-import rspack, { Compiler } from '@rspack/core';
-import { VirtualModulesPlugin } from '@rspack/core/dist/VirtualModulesPlugin';
+import rspack, { type Compiler } from '@rspack/core';
+import { type VirtualModulesPlugin } from '@rspack/core/dist/VirtualModulesPlugin';
 import { mdToReactServer } from '../webpack/defaults';
 
 const cjsSchemaPath = require.resolve('./../../cjs/runtime/schema');
